@@ -3,7 +3,7 @@
 Weather System Spotter is an advanced Python script for automatic analysis of weather maps, enabling detection and classification of meteorological systems (L and H) along with their characteristics.
 
 # Installation
-git clone https://github.com/your_project/weather-system-spotter.git
+git clone https://github.com/JacekPodanowski/wykrywacz-nizow.git
 
 - Install the required libraries:
 - OpenCV (cv2)
